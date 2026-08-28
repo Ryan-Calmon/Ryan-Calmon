@@ -1,5 +1,5 @@
 ## 💻 Ryan Calmon
-Me chamo Ryan Calmon, tenho 20 anos e atualmente estou no sexto período em Bacharelado em Ciência da Computação no Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET-RJ).
+Me chamo Ryan Calmon, tenho 20 anos e atualmente estou no sétimo período em Bacharelado em Ciência da Computação no Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET-RJ).
 
 <div style="display: inline_block"><br>
   <img align="center" alt="React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
