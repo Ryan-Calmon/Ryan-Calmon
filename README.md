@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ryan-calmon"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://etfdatabase.com.br"><img alt="ETF Database" src="https://img.shields.io/badge/ETF_Database-0B0E13?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://brotherscup.com.br"><img alt="Brothers Cup" src="https://img.shields.io/badge/Brothers_Cup-0B0E13?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://tabelas-brotherscup.vercel.app/"><img alt="Brothers Cup" src="https://img.shields.io/badge/Brothers_Cup-0B0E13?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 ---
