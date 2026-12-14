@@ -23,7 +23,6 @@ Fora do trabalho, organizo a **Brothers Cup**, um torneio de futevôlei, e mante
 | --- | --- | --- |
 | **[ETF Database](https://etfdatabase.com.br)** | Site público com todos os ETFs e BDRs de ETF negociados na B3. Projetei a arquitetura do zero: coleta do dado oficial da bolsa, API, frontend e deploy. **200+ usuários cadastrados.** | Python · FastAPI · React · S3 · AWS |
 | **[Idex Atlas](https://idexatlas.com.br)** | Plataforma de dados de crédito privado brasileiro: ativos, preços, curvas, eventos, carteiras e calculadora. Trabalho na integração de novas fontes e na manutenção em produção. | FastAPI · PostgreSQL · React · TypeScript |
-| **Índices IDEX** | Infraestrutura que processa, publica e fatura os índices de crédito da empresa. Por baixo, o Airflow orquestra as cargas em DAGs testadas, com padrão cobrado na CI e deploy contínuo. | Airflow · pandas · SQLAlchemy · AWS ECS |
 | **[Brothers Cup](https://brotherscup.com.br)** | Torneio de futevôlei com plataforma própria: inscrição de duplas, pagamento por PIX e cartão via Mercado Pago com aprovação automática, painel de administração e chaves geradas por categoria. **1M+ visualizações, 250+ atletas por etapa, R$ 150 mil+ de faturamento acumulado.** | React · TypeScript · Node.js · PostgreSQL |
 | **Simulador IBrX 100** | Motor de backtest em R para estratégias nas ações do IBrX 100, sem olhar o futuro: decide no fechamento, executa na abertura seguinte e paga 15 bps por operação. Trabalho em grupo na faculdade que vai virar meu TCC. | R · testthat |
 
@@ -43,5 +42,3 @@ Fora do trabalho, organizo a **Brothers Cup**, um torneio de futevôlei, e mante
 - Estágio full stack na Idex Analytics desde fevereiro de 2026
 - Brothers Cup no ar desde maio de 2025
 - Simulador IBrX 100 a caminho de virar TCC
-
-<p align="center"><sub>Aberto a vagas de engenharia de dados e full stack, de preferência no mercado financeiro.</sub></p>
