@@ -15,8 +15,6 @@
 
 Tenho 21 anos e estou no 7º período de Ciência da Computação. Trabalho como estagiário full stack na **Idex Analytics** (grupo Leto Capital), construindo as plataformas que levam dado de mercado da fonte oficial até a tela de quem decide: coleta na B3 e na ANBIMA, cargas orquestradas no Airflow, APIs em FastAPI e frontends em React, tudo rodando na AWS.
 
-Fora do trabalho, organizo a **Brothers Cup**, um torneio de futevôlei, e mantenho a plataforma que escrevi para ele.
-
 ## O que estou construindo
 
 | Projeto | O que é | Stack |
